@@ -1,0 +1,7 @@
+{
+    "website":{
+        "+app.schoology.com": {
+            "transparency": "body"
+        }
+    }
+}
